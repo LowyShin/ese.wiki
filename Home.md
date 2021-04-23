@@ -22,3 +22,9 @@ ESEサポーター様は最新のエネルギー活用情報が頂けさらに�
 * [ESEサポータータイプ](Supporter#ESEサポータータイプ)
 
 ※まだESEサポーターになってない方は上記のTwitterのDMにてお気軽にお問い合わせください。
+
+## 情報リンク
+
+* [リチウムイオンバッテリーの比較](https://talklowy-jp.blogspot.com/2021/04/blog-post.html)
+* [リン酸鉄と他のリチウムイオンバッテリーを比較してみた](https://camp-fire.jp/projects/407174/activities/259431)
+* [クラウドファンディングプロジェクト](https://camp-fire.jp/projects/407174)
