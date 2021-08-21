@@ -15,7 +15,7 @@ https://twitter.com/Lowyshin1
 ## マニュアル
 
 * [エナジーストレージマニュアル](esemanual)
-* [5 ~ 60V 変圧充電器](manual-adjadapter)
+* [60V 変圧充電器](manual-adjadapter)
 
 ## ESEサポーター
 
