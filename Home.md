@@ -12,9 +12,10 @@ https://twitter.com/Lowyshin1
 
 皆様と仲良く気軽くお付き合いしたいので個人のTwitterをそのまま使いたいと思います！
 
-## エナジーストレージマニュアル
+## マニュアル
 
 * [エナジーストレージマニュアル](esemanual)
+* [5 ~ 60V 変圧充電器](manual-adjadapter)
 
 ## ESEサポーター
 
