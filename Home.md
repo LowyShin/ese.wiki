@@ -1,5 +1,7 @@
 # ESE(Energy Storage Ecosystem)
 
+![ESE-1000](https://github.com/LowyShin/ese/blob/main/images/products/ese1000-top1.jpg)
+
 このページはESE(Energy Storage Ecosystem, エネルギー保管生態系)プロジェクトのために作ったページです。
 
 エネルギーを保管して使うエネルギーの循環(生態系)をもっと安く気軽にできる体験を続けて最先端のエネルギー技術を自分で上手く利用したい方々のためにこのプロジェクトを開設致しました。
