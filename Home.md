@@ -39,12 +39,17 @@ https://twitter.com/Lowyshin1
 
 ## イベント
 
-* [クラウドファンディング](crowdfunding202108.md)
+* [クラウドファンディング](crowdfunding202108)
 
 ## マニュアル
 
 * [エナジーストレージマニュアル](esemanual)
 * [60V 変圧充電器](manual-adjadapter)
+
+
+## 研究室
+
+* [バッテリーの疑問を解いてみる！](ese-research)
 
 ## ESEサポーター
 
