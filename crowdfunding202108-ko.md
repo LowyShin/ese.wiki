@@ -56,10 +56,10 @@
 
 
 
-![ese-v2-02-product](https://github.com/LowyShin/ese/blob/main/images/products/v2/sus_midashi_1.jfif)
+![ese-v2-02-product](https://github.com/LowyShin/ese/blob/main/images/products/v2/sus_midashi_1.png)
 
 
-![ese-v2-02-product-simple](https://github.com/LowyShin/ese/blob/main/images/products/v2/subtitle-simple.jfif)
+![ese-v2-02-product-simple](https://github.com/LowyShin/ese/blob/main/images/products/v2/subtitle-simple.png)
 
 많은 배터리들은 뛰어난 디자인에 다양한 기능이 있습니다.
 
@@ -111,7 +111,7 @@
 저희는 원하는 디자인의 악세사리를 사용하는데 꼭 필요한 AC전원과 12V 차량용 시거소켓, USB와 USB Type-C, 그리고 필요한 일부 소켓만으로 전력 공급의 표준을 지향하려고 합니다.
 
 
-![ese-v2-02-product-simple](https://github.com/LowyShin/ese/blob/main/images/products/v2/subtitle-safty.jfif)
+![ese-v2-02-product-simple](https://github.com/LowyShin/ese/blob/main/images/products/v2/subtitle-safty.png)
 
 
 ◆ BMS(Battery Management System, 과충전, 쇼트방지 등 배터리 보호 장치) 
@@ -150,7 +150,7 @@
 그리고 패널이 많다면 배터리의 입력 허용량을 초과할 수 있기 때문에 리미터 등으로 제한을 걸어야 합니다. 
 
 
-![ese-v2-02-product-simple](https://github.com/LowyShin/ese/blob/main/images/products/v2/subtitle-capacity.jfif)
+![ese-v2-02-product-simple](https://github.com/LowyShin/ese/blob/main/images/products/v2/subtitle-capacity.png)
 
 
 처음에는 42000mA(비행기에 가지고 탈 수 있는 최대용량)의 배터리에서 시작을 했습니다. 
@@ -173,7 +173,7 @@
 이제 비상용 배터리 하나 정도는 전기 자동차의 전력이 다 떨어졌을 때를 대비하여 놓을 생각을 해야할 시기가 되었습니다. 
 
 
-![ese-v2-02-product-simple](https://github.com/LowyShin/ese/blob/main/images/products/v2/subtitle-disaster.jfif)
+![ese-v2-02-product-simple](https://github.com/LowyShin/ese/blob/main/images/products/v2/subtitle-disaster.png)
 
 
 ◆ 재해등의 휴대성
@@ -218,7 +218,7 @@
 배터리가 모두 방전되어 있다면 어떨까요?
 
 
-![ese-v2-02-product-simple](https://github.com/LowyShin/ese/blob/main/images/products/v2/subtitle-solar.jfif)
+![ese-v2-02-product-simple](https://github.com/LowyShin/ese/blob/main/images/products/v2/subtitle-solar.png)
 
 
 처음에는 19V 100W의 휴대용 태양광 패널로 테스트를 했습니다. 
@@ -230,7 +230,7 @@
 MPPT모듈을 내장하고 있기 때문에 다양한 전압의 연결을 해도 최소한의 손실로 충전이 가능합니다. 따로 MPPT모듈을 구매할 필요가 없습니다. 
 
 
-![ese-v2-02-product-simple](https://github.com/LowyShin/ese/blob/main/images/products/v2/subtitle-support.jfif)
+![ese-v2-02-product-simple](https://github.com/LowyShin/ese/blob/main/images/products/v2/subtitle-support.png)
 
 
 타 전기 관련 크라우드 펀딩과는 달리 미래 전기를 이용한 에코시스템(생태계)를 만들고자 합니다. 

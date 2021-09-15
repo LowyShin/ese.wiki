@@ -56,10 +56,10 @@
 
 
 
-![ese-v2-02-product](https://github.com/LowyShin/ese/blob/main/images/products/v2/sus_midashi_1.jfif)
+![ese-v2-02-product](https://github.com/LowyShin/ese/blob/main/images/products/v2/sus_midashi_1.png)
 
 
-![ese-v2-02-product-simple](https://github.com/LowyShin/ese/blob/main/images/products/v2/subtitle-simple.jfif)
+![ese-v2-02-product-simple](https://github.com/LowyShin/ese/blob/main/images/products/v2/subtitle-simple.png)
 
 多くのバッテリーは華麗なるデザインと色んな機能がついて
 
@@ -121,7 +121,7 @@
 基本提供する2つのACコンセントと12V車用シーガーソケット、USBとUSB-Type-C さえあればなんでもできると思います。
 
 
-![ese-v2-02-product-simple](https://github.com/LowyShin/ese/blob/main/images/products/v2/subtitle-safty.jfif)
+![ese-v2-02-product-simple](https://github.com/LowyShin/ese/blob/main/images/products/v2/subtitle-safty.png)
 
 
 ◆ BMS(バッテリー・マネジメント・システム、過充電・ショート防止) 
@@ -171,7 +171,7 @@ BMS(バッテリー・マネジメント・システム、Battery Management Sys
 既に電動自転車の補助バッテリーとして使っており、今後家で充電できる電動自動車までポータブルチャージャーが作れるように開発を進めたいと思います。
 
 
-![ese-v2-02-product-simple](https://github.com/LowyShin/ese/blob/main/images/products/v2/subtitle-capacity.jfif)
+![ese-v2-02-product-simple](https://github.com/LowyShin/ese/blob/main/images/products/v2/subtitle-capacity.png)
 
 最初は42000mA(飛行機に乗せる最大容量)から色んな容量のバッテリーを作り試してみましたが、緊急時に持ち運べる最大の重さとキャンプに1個だけ持っていきたい場面を考えました。
 
@@ -200,7 +200,7 @@ BMS(バッテリー・マネジメント・システム、Battery Management Sys
 現在48Vの電動自転車までは問題なく充電できて、何日も充電しながら旅行ができることを確認しました。電動自転車の予備バッテリーを購入した場合モデルが変わったらバッテリーも使えなくなるのが一般的だったんですが、このような標準ACバッテリーなら電動自転車を変えてもアダプタだけ変えれば予備バッテリーとして外部で充電できます！
 
 
-![ese-v2-02-product-simple](https://github.com/LowyShin/ese/blob/main/images/products/v2/subtitle-disaster.jfif)
+![ese-v2-02-product-simple](https://github.com/LowyShin/ese/blob/main/images/products/v2/subtitle-disaster.png)
 
 
 ◆ 災害時の携帯性
@@ -250,7 +250,7 @@ BMS(バッテリー・マネジメント・システム、Battery Management Sys
 
 今お持ちの綺麗なデザインの大容量バッテリーは1ヶ月後どの位残ってますか？
 
-![ese-v2-02-product-simple](https://github.com/LowyShin/ese/blob/main/images/products/v2/subtitle-solar.jfif)
+![ese-v2-02-product-simple](https://github.com/LowyShin/ese/blob/main/images/products/v2/subtitle-solar.png)
 
 
 19V 100Wのポータブルソラーパネルを利用して充電してみました。問題なく充電できます。バッテリーのベースは12VですがMPPTモジュールが搭載されて12~19Vのどの入力電圧も対応できます。そして後部のバナナプラグは540Wの大容量充電機またはソーラーパネルが使えて同じくMPPTモジュールに繋がっています。
@@ -264,7 +264,7 @@ BMS(バッテリー・マネジメント・システム、Battery Management Sys
 太陽光パネル用のPVコネクターとかAnderson ソケットから取付けと取外しが楽なIP68防水のコネクター等様々なコネクターで過電流テストを行いご参加のメンバーがお持ちのデバイスとのつなぎ合わせもお手伝い致します。
 
 
-![ese-v2-02-product-simple](https://github.com/LowyShin/ese/blob/main/images/products/v2/subtitle-support.jfif)
+![ese-v2-02-product-simple](https://github.com/LowyShin/ese/blob/main/images/products/v2/subtitle-support.png)
 
 
 他の電気関連クラウドファンディングとは違い、一度クラウドファンディングにご参加頂いた皆様の製品また他の製品に関してのサポートは全て専門家による対応を行います。
