@@ -1,3 +1,5 @@
+# 2200Wh 초대용량 배터리 크라우드펀딩
+
 <b>전기는 이미 석유보다 중요한 에너지원이 되어 있습니다. 하지만 전기 보관용 배터리가격이 너무 비싸 마음대로 사용할 수 없는 상태입니다. 디자인, 광고, 잡기능을 넣어서 비싸게 된 배터리보다 공학출신이 만든 순수한 배터리만을 제공하고자 합니다. </b>
 
 ![ese-v2](https://github.com/LowyShin/ese/blob/main/images/products/v2/ese-top-01.jpg)
@@ -56,10 +58,9 @@
 
 
 
-![ese-v2-02-product](https://github.com/LowyShin/ese/blob/main/images/products/v2/sus_midashi_1.png)
+## 제작자의 고집
 
-
-![ese-v2-02-product-simple](https://github.com/LowyShin/ese/blob/main/images/products/v2/subtitle-simple.png)
+## 심플함
 
 많은 배터리들은 뛰어난 디자인에 다양한 기능이 있습니다.
 
@@ -111,8 +112,7 @@
 저희는 원하는 디자인의 악세사리를 사용하는데 꼭 필요한 AC전원과 12V 차량용 시거소켓, USB와 USB Type-C, 그리고 필요한 일부 소켓만으로 전력 공급의 표준을 지향하려고 합니다.
 
 
-![ese-v2-02-product-simple](https://github.com/LowyShin/ese/blob/main/images/products/v2/subtitle-safty.png)
-
+## 안전성
 
 ### ◆ BMS(Battery Management System, 과충전, 쇼트방지 등 배터리 보호 장치)
 
@@ -154,8 +154,7 @@
 그리고 패널이 많다면 배터리의 입력 허용량을 초과할 수 있기 때문에 리미터 등으로 제한을 걸어야 합니다. 
 
 
-![ese-v2-02-product-simple](https://github.com/LowyShin/ese/blob/main/images/products/v2/subtitle-capacity.png)
-
+## 용량에 대한 고민
 
 처음에는 42000mA(비행기에 가지고 탈 수 있는 최대용량)의 배터리에서 시작을 했습니다. 
 하지만, 너무 작고 캠프 등으로 쓰기에는 적절하지 않아 점점 사이즈를 키우게 되었습니다. 
@@ -177,10 +176,7 @@
 이제 비상용 배터리 하나 정도는 전기 자동차의 전력이 다 떨어졌을 때를 대비하여 놓을 생각을 해야할 시기가 되었습니다. 
 
 
-![ese-v2-02-product-simple](https://github.com/LowyShin/ese/blob/main/images/products/v2/subtitle-disaster.png)
-
-
-### ◆ 재해등의 휴대성
+## ◆ 재해등의 휴대성
 
 1기의 많은 분들의 말씀이 있었습니다. 
 
@@ -203,7 +199,7 @@
 여러분이 다른 곳에서 봤던 멋진 디자인의 배터리는 정말로 당신의 희망을 100% 충족하고 있습니까?
 
 
-### ◆ 배터리의 자연 방전 방지를 위한 노력
+## ◆ 배터리의 자연 방전 방지를 위한 노력
 
 많은 멋진 디자인의 배터리는 스위치가 전자식입니다. 
 이 이야기는 언제나 보드에 전류가 흐르고 있어서 전기적 반응에 의해 전원이 들어오게 됩니다. 
@@ -222,8 +218,7 @@
 배터리가 모두 방전되어 있다면 어떨까요?
 
 
-![ese-v2-02-product-simple](https://github.com/LowyShin/ese/blob/main/images/products/v2/subtitle-solar.png)
-
+## 태양광 지원(Solar panel)
 
 처음에는 19V 100W의 휴대용 태양광 패널로 테스트를 했습니다. 
 
@@ -234,8 +229,7 @@
 MPPT모듈을 내장하고 있기 때문에 다양한 전압의 연결을 해도 최소한의 손실로 충전이 가능합니다. 따로 MPPT모듈을 구매할 필요가 없습니다. 
 
 
-![ese-v2-02-product-simple](https://github.com/LowyShin/ese/blob/main/images/products/v2/subtitle-support.png)
-
+## 서포트
 
 타 전기 관련 크라우드 펀딩과는 달리 미래 전기를 이용한 에코시스템(생태계)를 만들고자 합니다. 
 
