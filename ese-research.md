@@ -11,7 +11,7 @@
 
 <b>並列連結できます！</B>
 
-![ese-parallel](https://github.com/LowyShin/ese/blob/main/images/products/v2/ESE-ConnExam01.png)
+![ese-parallel](https://github.com/LowyShin/ese/blob/main/images/products/v2/ESE-ConnExam01.jpg)
 
 図のように3台のバッテリーの太陽光パネルをバナナプラグに、そしてフロントの出力または充電ソケットを3台とも繋げると太陽光パネルから3台の一番残量が低いバッテリーが優先的に充電されます。
 そしてバランスを合わせるためにフロントの5525ソケットまたはGX16ソケットに繋げるとバッテリー残量が大きいところから少ないバッテリーに充電されます。しかしバッテリーからバッテリーへの充電になってしまうので総充電回数が減るのでお勧めではないですがいつもバランスを保てるようにしたいと思ったらこのように繋げるのが一番望ましいと思います。
